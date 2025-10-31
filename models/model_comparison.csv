@@ -1,0 +1,4 @@
+model,best_params,cv_mean_auc,cv_std_auc,test_auc
+random_forest,"{'max_depth': 8, 'min_samples_leaf': 3, 'n_estimators': 200}",0.6908025062321937,0.005649289793864307,0.6825365028490028
+grad_boost,"{'learning_rate': 0.05, 'max_depth': 3, 'n_estimators': 100}",0.6825323295049858,0.011681588991377409,0.6802773326210826
+logistic,"{'C': 0.01, 'penalty': 'l2', 'solver': 'lbfgs'}",0.7014556623931625,0.01384070707969925,0.6787526709401709

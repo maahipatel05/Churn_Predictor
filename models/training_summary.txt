@@ -1,0 +1,3 @@
+logreg: AUC=0.8421349040274871
+rf: AUC=0.8386421762380842
+Selected:logreg

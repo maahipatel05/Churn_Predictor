@@ -1,0 +1,35 @@
+[
+  {
+    "model": "logistic",
+    "best_params": {
+      "C": 0.01,
+      "penalty": "l2",
+      "solver": "lbfgs"
+    },
+    "cv_mean_auc": 0.7014556623931625,
+    "cv_std_auc": 0.01384070707969925,
+    "test_auc": 0.6787526709401709
+  },
+  {
+    "model": "random_forest",
+    "best_params": {
+      "max_depth": 8,
+      "min_samples_leaf": 3,
+      "n_estimators": 200
+    },
+    "cv_mean_auc": 0.6908025062321937,
+    "cv_std_auc": 0.005649289793864307,
+    "test_auc": 0.6825365028490028
+  },
+  {
+    "model": "grad_boost",
+    "best_params": {
+      "learning_rate": 0.05,
+      "max_depth": 3,
+      "n_estimators": 100
+    },
+    "cv_mean_auc": 0.6825323295049858,
+    "cv_std_auc": 0.011681588991377409,
+    "test_auc": 0.6802773326210826
+  }
+]
